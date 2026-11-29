@@ -6,6 +6,7 @@ All notable changes to the design system are recorded here. Versions follow [sem
 
 ### Added
 - Swift package `FolioTokens` with Brand 2 tokens for SwiftUI, generated from the token JSON by `scripts/build-swift-tokens.mjs` (`npm run tokens:swift`). Keeps the three tiers and aliases: `Brand2.Primitive`, `Brand2.Semantic`, `Brand2.Component`.
+- Brand 2 fonts bundled in the Swift package (DM Sans variable, Barlow Condensed SemiBold and Bold, DM Mono Regular, all SIL OFL 1.1), registered with `FolioFonts.register()`.
 - CI: `build-tokens` fails when the committed Swift file is out of date; new `swift-test` check builds and tests the package on macOS.
 
 ## 1.0.0 — 2026-10-24

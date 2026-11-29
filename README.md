@@ -93,7 +93,29 @@ After changing a token, regenerate the Swift file and commit it with the JSON ch
 npm run tokens:swift --workspace=packages/design-system
 ```
 
-The `build-tokens` check fails if the committed Swift file is out of date, and `swift-test` builds and tests the package. The app has to bundle and register the fonts (DM Sans, Barlow Condensed, DM Mono); otherwise iOS falls back to the system font. Brand 3's light overrides are not generated yet.
+The `build-tokens` check fails if the committed Swift file is out of date, and `swift-test` builds and tests the package. Brand 3's light overrides are not generated yet.
+
+### Fonts
+
+The package bundles the Brand 2 fonts from [Google Fonts](https://github.com/google/fonts), each under the SIL Open Font License 1.1 (licences next to the files in `Resources/Fonts`):
+
+| Family | File | Weights used |
+|---|---|---|
+| DM Sans | `DMSans-Variable.ttf` (variable, `opsz` and `wght`) | 400, 500, 600 |
+| Barlow Condensed | `BarlowCondensed-SemiBold.ttf`, `BarlowCondensed-Bold.ttf` | 600, 700 |
+| DM Mono | `DMMono-Regular.ttf` | 400 |
+
+Register them once at launch, before any view uses a token font:
+
+```swift
+@main
+struct MovieApp: App {
+    init() { FolioFonts.register() }
+    var body: some Scene { WindowGroup { ContentView() } }
+}
+```
+
+`Font.token(family:size:weight:)` then picks the matching DM Sans instance from the variable file. One difference from the web: SwiftUI uses DM Sans's default 9pt optical size for weight 400 and the 14pt instances for 500 and 600, where browsers set the optical size from the font size. Widths differ by under 1% at 40pt. To add a weight or family, add the file here and the token that uses it.
 
 ## Source of truth
 

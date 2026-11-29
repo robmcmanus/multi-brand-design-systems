@@ -13,7 +13,8 @@ let package = Package(
     targets: [
         .target(
             name: "FolioTokens",
-            path: "packages/design-system-swift/Sources/FolioTokens"
+            path: "packages/design-system-swift/Sources/FolioTokens",
+            resources: [.copy("Resources/Fonts")]
         ),
         .testTarget(
             name: "FolioTokensTests",

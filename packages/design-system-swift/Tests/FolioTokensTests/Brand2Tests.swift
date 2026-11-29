@@ -1,5 +1,6 @@
 import FolioTokens
 import SwiftUI
+import CoreText
 import XCTest
 
 final class Brand2Tests: XCTestCase {
@@ -24,5 +25,17 @@ final class Brand2Tests: XCTestCase {
         XCTAssertEqual(Brand2.Semantic.Motion.Easing.default, CubicBezier(0, 0, 0.58, 1))
         XCTAssertEqual(Brand2.Semantic.Shadow.md.layers.count, 2)
         XCTAssertTrue(Brand2.Semantic.Shadow.focus.layers[0].isRing)
+    }
+
+    func testBundledFontsRegisterUnderTheTokenFamilyNames() {
+        XCTAssertEqual(FolioFonts.register(), [])
+        XCTAssertEqual(FolioFonts.register(), [], "a second call must not report failures")
+        let available = Set(CTFontManagerCopyAvailableFontFamilyNames() as! [String])
+        for family in FolioFonts.brand2Families {
+            XCTAssertTrue(available.contains(family), "\(family) is not registered")
+        }
+        XCTAssertTrue(FolioFonts.brand2Families.contains(Brand2.Semantic.Typography.FontFamily.base))
+        XCTAssertTrue(FolioFonts.brand2Families.contains(Brand2.Semantic.Typography.FontFamily.display))
+        XCTAssertTrue(FolioFonts.brand2Families.contains(Brand2.Semantic.Typography.FontFamily.mono))
     }
 }
