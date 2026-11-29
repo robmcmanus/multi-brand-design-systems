@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "tokens": "node build-tokens.mjs",
+    "tokens:swift": "node scripts/build-swift-tokens.mjs 2",
     "dev": "npm run tokens && vite",
     "build": "npm run tokens && tsc && vite build",
     "preview": "vite preview",

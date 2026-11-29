@@ -6,3 +6,5 @@ storybook-static
 *.local
 
 .DS_Store
+.build
+.swiftpm

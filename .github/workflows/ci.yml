@@ -47,3 +47,12 @@ jobs:
 
       - name: Build Storybook
         run: npm run build-storybook --workspace=packages/design-system
+
+  swift-test:
+    name: swift-test
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and test the Swift tokens
+        run: swift test
