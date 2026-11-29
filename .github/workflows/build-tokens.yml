@@ -30,3 +30,7 @@ jobs:
             test -s "$f" || { echo "Missing or empty: $f"; exit 1; }
           done
           ls -l
+
+      - name: Check the Swift tokens are up to date
+        working-directory: packages/design-system
+        run: node scripts/build-swift-tokens.mjs 2 --check
