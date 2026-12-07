@@ -1,0 +1,162 @@
+/* ─── Card ───────────────────────────────────────────────────────────────────
+   Surface from component/card tokens; text from component/typography tokens.
+   Mirrors the Card component set in Figma (Movie, Cinema, Session).
+   ─────────────────────────────────────────────────────────────────────────── */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-component-card-gap);
+  padding: var(--ds-component-card-padding);
+  background-color: var(--ds-component-card-background);
+  border: var(--ds-component-card-border-width) solid var(--ds-component-card-border);
+  border-radius: var(--ds-component-card-border-radius);
+  box-shadow: var(--ds-component-card-shadow);
+  color: var(--ds-component-card-body-color);
+}
+
+.card p,
+.card ul,
+.card h2,
+.card h3,
+.card h4 {
+  margin: 0;
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-spacing-component-25);
+  min-width: 0;
+}
+
+/* Movie: large condensed title (Heading 1), small emphasised meta line */
+.movieTitle {
+  font-family: var(--ds-component-typography-heading-1-font-family);
+  font-size: var(--ds-component-typography-heading-1-font-size);
+  font-weight: var(--ds-component-typography-heading-1-font-weight);
+  line-height: var(--ds-component-typography-heading-1-line-height);
+  letter-spacing: var(--ds-component-typography-heading-1-letter-spacing);
+  color: var(--ds-component-card-title-color);
+}
+
+.movieMeta {
+  font-family: var(--ds-component-typography-label-sm-font-family);
+  font-size: var(--ds-component-typography-label-sm-font-size);
+  font-weight: var(--ds-component-typography-label-sm-font-weight);
+  line-height: var(--ds-component-typography-label-sm-line-height);
+  letter-spacing: var(--ds-component-typography-label-sm-letter-spacing);
+  color: var(--ds-component-card-meta-color);
+}
+
+/* Cinema and session: Heading 3 name, Body sm address */
+.title {
+  font-family: var(--ds-component-typography-heading-3-font-family);
+  font-size: var(--ds-component-typography-heading-3-font-size);
+  font-weight: var(--ds-component-typography-heading-3-font-weight);
+  line-height: var(--ds-component-typography-heading-3-line-height);
+  letter-spacing: var(--ds-component-typography-heading-3-letter-spacing);
+  color: var(--ds-component-card-title-color);
+}
+
+.meta,
+.synopsis {
+  font-family: var(--ds-component-typography-body-sm-font-family);
+  font-size: var(--ds-component-typography-body-sm-font-size);
+  font-weight: var(--ds-component-typography-body-sm-font-weight);
+  line-height: var(--ds-component-typography-body-sm-line-height);
+  letter-spacing: var(--ds-component-typography-body-sm-letter-spacing);
+  color: var(--ds-color-text-secondary);
+}
+
+.synopsis {
+  color: var(--ds-component-card-body-color);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.showing {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-spacing-component-50);
+}
+
+.overline {
+  font-family: var(--ds-component-typography-overline-font-family);
+  font-size: var(--ds-component-typography-overline-font-size);
+  font-weight: var(--ds-component-typography-overline-font-weight);
+  line-height: var(--ds-component-typography-overline-line-height);
+  letter-spacing: var(--ds-component-typography-overline-letter-spacing);
+  color: var(--ds-color-text-secondary);
+}
+
+.times {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-spacing-component-50);
+  padding: 0;
+  list-style: none;
+}
+
+.soldOut {
+  text-decoration: line-through;
+  color: var(--ds-color-text-disabled);
+  cursor: not-allowed;
+}
+
+.more {
+  padding-block: var(--ds-spacing-component-50);
+  padding-inline: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font-family: var(--ds-component-typography-label-sm-font-family);
+  font-size: var(--ds-component-typography-label-sm-font-size);
+  font-weight: var(--ds-component-typography-label-sm-font-weight);
+  letter-spacing: var(--ds-component-typography-label-sm-letter-spacing);
+  color: var(--ds-color-text-link);
+}
+.more:hover { color: var(--ds-color-text-link-hover); }
+.more:focus-visible {
+  outline: none;
+  box-shadow: var(--ds-shadow-focus);
+}
+
+/* Session: cinema on the left, time on the right */
+.sessionRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-spacing-component-75);
+}
+
+.sessionTime {
+  flex-shrink: 0;
+  font-family: var(--ds-component-typography-heading-2-font-family);
+  font-size: var(--ds-component-typography-heading-2-font-size);
+  font-weight: var(--ds-component-typography-heading-2-font-weight);
+  line-height: var(--ds-component-typography-heading-2-line-height);
+  letter-spacing: var(--ds-component-typography-heading-2-letter-spacing);
+  color: var(--ds-component-card-title-color);
+}
+
+.struck { text-decoration: line-through; }
+
+/* The action (usually a Button) fills the card's width */
+.action {
+  display: flex;
+  flex-direction: column;
+}
+.action > * { width: 100%; }
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
