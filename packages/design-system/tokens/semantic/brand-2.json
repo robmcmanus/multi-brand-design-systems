@@ -156,6 +156,7 @@
       "50":  { "$value": "{spacing.50}",  "$type": "dimension", "$description": "8px" },
       "75":  { "$value": "{spacing.75}",  "$type": "dimension", "$description": "12px" },
       "100": { "$value": "{spacing.100}", "$type": "dimension", "$description": "16px" },
+      "125": { "$value": "{spacing.125}", "$type": "dimension", "$description": "20px" },
       "150": { "$value": "{spacing.150}", "$type": "dimension", "$description": "24px" },
       "200": { "$value": "{spacing.200}", "$type": "dimension", "$description": "32px" }
     },
