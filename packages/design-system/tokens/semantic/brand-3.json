@@ -1,5 +1,5 @@
 {
-  "$description": "Brand 3 semantic tokens — Internal tools / Sci-fi HUD. Dark mode default. Light mode overrides live in brand-3-light.json (colour and shadow only). Cyan accent, electric purple secondary, monospace-first.",
+  "$description": "Brand 3 semantic tokens. Dark mode default. Light mode overrides live in brand-3-light.json (colour and shadow only). Cyan accent, electric purple secondary, monospace-first.",
   "color": {
     "background": {
       "canvas": { "$value": "{color.void.800}", "$type": "color", "$description": "#091019 — deep space dark" },

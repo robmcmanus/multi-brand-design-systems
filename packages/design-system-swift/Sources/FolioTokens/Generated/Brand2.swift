@@ -5,7 +5,7 @@
 import CoreGraphics
 import SwiftUI
 
-/// Brand 2 semantic tokens — Movie-finding app. Cream canvas. Yellow CTA, red accent, blue secondary.
+/// Brand 2 semantic tokens. Cream canvas. Yellow CTA, red accent, blue secondary.
 public enum Brand2 {
     /// Raw values. Do not use these in views; use Semantic or Component tokens.
     public enum Primitive {

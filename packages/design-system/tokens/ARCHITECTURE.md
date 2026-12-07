@@ -152,7 +152,6 @@ All brand CSS files are loaded simultaneously. The `data-brand` attribute determ
 
 | | Brand 1 | Brand 2 | Brand 3 |
 |---|---|---|---|
-| **Archetype** | Portfolio / Folio site | Movie-finding app | Internal tools / sci-fi HUD |
 | **Mode** | Light | Light | Dark default, light mode |
 | **Accent** | Indigo | Yellow CTA, red accent, blue secondary | Cyan, electric purple secondary |
 | **Type — UI** | Inter | DM Sans | Space Grotesk |
