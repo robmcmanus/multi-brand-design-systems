@@ -14,9 +14,9 @@ All notable changes to the design system are recorded here. Versions follow [sem
 First tagged release.
 
 ### Brands and themes
-- Brand 1 (Portfolio): light, indigo, Inter.
-- Brand 2 (Movie finder): light, yellow, red and blue, DM Sans, Barlow Condensed and DM Mono.
-- Brand 3 (Internal tools): dark by default, with a light mode (`data-theme="light"`), cyan and purple, Space Grotesk.
+- Brand 1: light, indigo, Inter.
+- Brand 2: light, yellow, red and blue, DM Sans, Barlow Condensed and DM Mono.
+- Brand 3: dark by default, with a light mode (`data-theme="light"`), cyan and purple, Space Grotesk.
 - Brand switching through `data-brand` on `<html>`.
 
 ### Tokens

@@ -14,9 +14,9 @@ const preview: Preview = {
         title: 'Brand',
         icon: 'paintbrush',
         items: [
-          { value: '1', title: 'Brand 1 — Portfolio' },
-          { value: '2', title: 'Brand 2 — Movie finder' },
-          { value: '3', title: 'Brand 3 — Internal tools' },
+          { value: '1', title: 'Brand 1' },
+          { value: '2', title: 'Brand 2' },
+          { value: '3', title: 'Brand 3' },
         ],
         dynamicTitle: true,
       },
