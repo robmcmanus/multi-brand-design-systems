@@ -4,11 +4,9 @@ Three design systems for three invented brands, built from one shared token arch
 
 The brands differ in more than colour. Each has its own palette, type, spacing, radius and motion, and its own set of components.
 
-| Brand | Character |
-|---|---|
-| Brand 1 | Light, restrained. White canvas, near-black type, cool greys, indigo accent. Square controls. |
-| Brand 2 | Warm and bold. Warm neutrals, yellow action colour, condensed display type. |
-| Brand 3 | Dark and technical. Deep blue-black canvas, cyan glow accents, Space Grotesk. Dark by default, with a light mode. |
+- Brand 1
+- Brand 2
+- Brand 3
 
 ## Repository layout
 
