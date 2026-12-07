@@ -143,6 +143,7 @@
       "50":  { "$value": "{spacing.50}",  "$type": "dimension", "$description": "8px — compact padding" },
       "75":  { "$value": "{spacing.75}",  "$type": "dimension", "$description": "12px — default padding-block" },
       "100": { "$value": "{spacing.100}", "$type": "dimension", "$description": "16px — default padding-inline" },
+      "125": { "$value": "{spacing.125}", "$type": "dimension", "$description": "20px — large control padding-block" },
       "150": { "$value": "{spacing.150}", "$type": "dimension", "$description": "24px — spacious padding" },
       "200": { "$value": "{spacing.200}", "$type": "dimension", "$description": "32px — large component padding" }
     },

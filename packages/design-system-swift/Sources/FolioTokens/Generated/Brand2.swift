@@ -493,6 +493,9 @@ public enum Brand2 {
                 /// 16px
                 /// Alias of `spacing.100`.
                 public static let _100: CoreGraphics.CGFloat = Brand2.Primitive.Spacing._100
+                /// 20px
+                /// Alias of `spacing.125`.
+                public static let _125: CoreGraphics.CGFloat = Brand2.Primitive.Spacing._125
                 /// 24px
                 /// Alias of `spacing.150`.
                 public static let _150: CoreGraphics.CGFloat = Brand2.Primitive.Spacing._150
@@ -548,8 +551,8 @@ public enum Brand2 {
                 public static let borderRadius: CoreGraphics.CGFloat = Brand2.Semantic.BorderRadius.control
                 /// Alias of `spacing.component.100`.
                 public static let paddingX: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._100
-                /// Alias of `spacing.component.75`.
-                public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._75
+                /// Alias of `spacing.component.100`.
+                public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._100
                 /// Alias of `typography.font-family.base`.
                 public static let fontFamily: Swift.String = Brand2.Semantic.Typography.FontFamily.base
                 /// Alias of `typography.size.md`.
@@ -589,8 +592,8 @@ public enum Brand2 {
                 public static let borderRadius: CoreGraphics.CGFloat = Brand2.Semantic.BorderRadius.control
                 /// Alias of `spacing.component.100`.
                 public static let paddingX: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._100
-                /// Alias of `spacing.component.75`.
-                public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._75
+                /// Alias of `spacing.component.100`.
+                public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._100
                 /// Alias of `typography.font-family.base`.
                 public static let fontFamily: Swift.String = Brand2.Semantic.Typography.FontFamily.base
                 /// Alias of `typography.size.md`.
@@ -622,8 +625,8 @@ public enum Brand2 {
                 public static let borderRadius: CoreGraphics.CGFloat = Brand2.Semantic.BorderRadius.control
                 /// Alias of `spacing.component.100`.
                 public static let paddingX: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._100
-                /// Alias of `spacing.component.75`.
-                public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._75
+                /// Alias of `spacing.component.100`.
+                public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._100
                 /// Alias of `typography.font-family.base`.
                 public static let fontFamily: Swift.String = Brand2.Semantic.Typography.FontFamily.base
                 /// Alias of `typography.size.md`.
@@ -649,8 +652,8 @@ public enum Brand2 {
                 public static let borderRadius: CoreGraphics.CGFloat = Brand2.Semantic.BorderRadius.control
                 /// Alias of `spacing.component.100`.
                 public static let paddingX: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._100
-                /// Alias of `spacing.component.75`.
-                public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._75
+                /// Alias of `spacing.component.100`.
+                public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._100
                 /// Alias of `typography.font-family.base`.
                 public static let fontFamily: Swift.String = Brand2.Semantic.Typography.FontFamily.base
                 /// Alias of `typography.size.md`.
@@ -672,8 +675,8 @@ public enum Brand2 {
                 public enum Lg {
                     /// Alias of `spacing.component.150`.
                     public static let paddingX: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._150
-                    /// Alias of `spacing.component.75`.
-                    public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._75
+                    /// Alias of `spacing.component.125`.
+                    public static let paddingY: CoreGraphics.CGFloat = Brand2.Semantic.Spacing.Component._125
                     /// Alias of `typography.size.lg`.
                     public static let fontSize: CoreGraphics.CGFloat = Brand2.Semantic.Typography.Size.lg
                 }
